@@ -26,6 +26,7 @@
 | [/aurafall](https://danielh325.github.io/aurafall/) | Aurafall |
 | [/cat](https://danielh325.github.io/cat/) | Cat Qubit Lab |
 | [/hoops](https://danielh325.github.io/hoops/) | Hoops, college basketball ratings |
+| [/nutrisam](https://danielh325.github.io/nutrisam/) | NutriSAM, malnutrition arm check |
 | [/ist](https://danielh325.github.io/ist/) | IST school homepage |
 
 ## How it works
