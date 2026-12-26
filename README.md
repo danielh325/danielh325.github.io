@@ -25,6 +25,7 @@
 | [/tra](https://danielh325.github.io/tra/) | Teen Research Association |
 | [/aurafall](https://danielh325.github.io/aurafall/) | Aurafall |
 | [/cat](https://danielh325.github.io/cat/) | Cat Qubit Lab |
+| [/hoops](https://danielh325.github.io/hoops/) | Hoops, college basketball ratings |
 | [/ist](https://danielh325.github.io/ist/) | IST school homepage |
 
 ## How it works
