@@ -24,6 +24,7 @@
 | [/eataway](https://danielh325.github.io/eataway/) | EatAway NutriScan |
 | [/tra](https://danielh325.github.io/tra/) | Teen Research Association |
 | [/aurafall](https://danielh325.github.io/aurafall/) | Aurafall |
+| [/cat](https://danielh325.github.io/cat/) | Cat Qubit Lab |
 | [/ist](https://danielh325.github.io/ist/) | IST school homepage |
 
 ## How it works
