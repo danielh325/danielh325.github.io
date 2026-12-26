@@ -27,6 +27,7 @@
 | [/cat](https://danielh325.github.io/cat/) | Cat Qubit Lab |
 | [/hoops](https://danielh325.github.io/hoops/) | Hoops, college basketball ratings |
 | [/nutrisam](https://danielh325.github.io/nutrisam/) | NutriSAM, malnutrition arm check |
+| [/tb](https://danielh325.github.io/tb/) | ChestRead, chest X-ray reader |
 | [/ist](https://danielh325.github.io/ist/) | IST school homepage |
 
 ## How it works
